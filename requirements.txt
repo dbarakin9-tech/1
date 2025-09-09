@@ -1,0 +1,3 @@
+python-telegram-bot==21.6
+nest_asyncio
+python-dotenv==1.0.1
